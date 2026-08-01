@@ -171,27 +171,6 @@ INSERT INTO PurchaseItem VALUES (1, 5, 0, 99.99);
 
 ---
 
-## Demo Walkthrough
-
-Suggested order for the video:
-
-1. **Schema** — `\d+ creditcard` and `\d+ purchase` in psql; point out the
-   composite primary key and the composite foreign key.
-2. **Queries** — run `sql/queries.sql`. In query 5, note where
-   `AvgPricePaid` differs from `CurrentPrice`: that gap is the historical
-   pricing design working.
-3. **Constraint enforcement** — paste the three failing statements above
-   and show the database refusing each one.
-4. **CLI as a customer** — search the catalog, add a card, place a
-   multi-item order, view the order in history.
-5. **CLI as staff** — run the low-stock report, restock an item, change a
-   product's price, then show in order history that past orders kept the
-   old price.
-6. **Rollback** — attempt an order for more units than exist; show the
-   error, then show stock is unchanged.
-
----
-
 ## Environment
 
 PostgreSQL 16 and Python 3.10+. For MySQL, see the notes at the top of
